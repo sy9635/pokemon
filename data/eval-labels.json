@@ -1,0 +1,410 @@
+{
+  "PF304569": {
+    "genres": [
+      "인디·밴드",
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T04:20:13.880Z",
+    "source": "manual"
+  },
+  "PF305231": {
+    "genres": [
+      "R&B·소울"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:02:44.084Z",
+    "source": "manual"
+  },
+  "PF305236": {
+    "genres": [],
+    "unsure": true,
+    "at": "2026-11-19T03:03:01.487Z",
+    "source": "manual"
+  },
+  "PF299887": {
+    "genres": [
+      "인디·밴드",
+      "R&B·소울"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:03:27.823Z",
+    "source": "accepted"
+  },
+  "PF303226": {
+    "genres": [
+      "기타"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:03:30.911Z",
+    "source": "accepted"
+  },
+  "PF304558": {
+    "genres": [],
+    "unsure": true,
+    "at": "2026-11-19T03:03:39.297Z",
+    "source": "manual"
+  },
+  "PF297379": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:03:41.801Z",
+    "source": "accepted"
+  },
+  "PF303562": {
+    "genres": [
+      "재즈",
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:05.197Z",
+    "source": "manual"
+  },
+  "PF297380": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:09.581Z",
+    "source": "accepted"
+  },
+  "PF300915": {
+    "genres": [
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:11.749Z",
+    "source": "accepted"
+  },
+  "PF303225": {
+    "genres": [
+      "록·메탈",
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:12.910Z",
+    "source": "accepted"
+  },
+  "PF303596": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:14.144Z",
+    "source": "accepted"
+  },
+  "PF301636": {
+    "genres": [
+      "EDM·일렉트로닉",
+      "록·메탈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:15.338Z",
+    "source": "accepted"
+  },
+  "PF306087": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:23.497Z",
+    "source": "accepted"
+  },
+  "PF303557": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:24.343Z",
+    "source": "accepted"
+  },
+  "PF303223": {
+    "genres": [
+      "댄스·아이돌",
+      "힙합·랩"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:24.964Z",
+    "source": "accepted"
+  },
+  "PF304557": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:25.514Z",
+    "source": "accepted"
+  },
+  "PF298542": {
+    "genres": [
+      "인디·밴드",
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:26.190Z",
+    "source": "accepted"
+  },
+  "PF304556": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:26.754Z",
+    "source": "accepted"
+  },
+  "PF285499": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:42.339Z",
+    "source": "manual"
+  },
+  "PF304657": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:43.570Z",
+    "source": "accepted"
+  },
+  "PF305743": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:44.218Z",
+    "source": "accepted"
+  },
+  "PF303568": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:44.699Z",
+    "source": "accepted"
+  },
+  "PF305149": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:45.116Z",
+    "source": "accepted"
+  },
+  "PF306195": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:45.565Z",
+    "source": "accepted"
+  },
+  "PF305152": {
+    "genres": [
+      "발라드",
+      "댄스·아이돌"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:46.155Z",
+    "source": "accepted"
+  },
+  "PF306050": {
+    "genres": [
+      "트로트"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:46.626Z",
+    "source": "accepted"
+  },
+  "PF304624": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:52.458Z",
+    "source": "accepted"
+  },
+  "PF305740": {
+    "genres": [
+      "트로트"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:04:53.051Z",
+    "source": "accepted"
+  },
+  "PF300124": {
+    "genres": [
+      "댄스·아이돌"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:01.175Z",
+    "source": "manual"
+  },
+  "PF304581": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:02.277Z",
+    "source": "accepted"
+  },
+  "PF305145": {
+    "genres": [
+      "록·메탈",
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:02.378Z",
+    "source": "accepted"
+  },
+  "PF300186": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:03.215Z",
+    "source": "accepted"
+  },
+  "PF306190": {
+    "genres": [
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:03.805Z",
+    "source": "accepted"
+  },
+  "PF305197": {
+    "genres": [
+      "기타"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:04.306Z",
+    "source": "accepted"
+  },
+  "PF305126": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:05.030Z",
+    "source": "accepted"
+  },
+  "PF306108": {
+    "genres": [
+      "EDM·일렉트로닉"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:05.532Z",
+    "source": "accepted"
+  },
+  "PF299069": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:05.982Z",
+    "source": "accepted"
+  },
+  "PF305195": {
+    "genres": [
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:06.364Z",
+    "source": "accepted"
+  },
+  "PF305192": {
+    "genres": [
+      "포크·어쿠스틱"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:06.771Z",
+    "source": "accepted"
+  },
+  "PF305140": {
+    "genres": [
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:07.118Z",
+    "source": "accepted"
+  },
+  "PF301500": {
+    "genres": [
+      "발라드",
+      "R&B·소울"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:07.415Z",
+    "source": "accepted"
+  },
+  "PF303578": {
+    "genres": [
+      "인디·밴드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:07.849Z",
+    "source": "accepted"
+  },
+  "PF305193": {
+    "genres": [
+      "댄스·아이돌"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:11.450Z",
+    "source": "manual"
+  },
+  "PF301553": {
+    "genres": [
+      "발라드",
+      "댄스·아이돌"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:11.897Z",
+    "source": "accepted"
+  },
+  "PF300132": {
+    "genres": [
+      "재즈"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:12.191Z",
+    "source": "accepted"
+  },
+  "PF305190": {
+    "genres": [
+      "기타"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:18.216Z",
+    "source": "manual"
+  },
+  "PF301534": {
+    "genres": [
+      "록·메탈",
+      "발라드"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:18.687Z",
+    "source": "accepted"
+  },
+  "PF306027": {
+    "genres": [
+      "기타"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:23.359Z",
+    "source": "manual"
+  },
+  "PF304625": {
+    "genres": [
+      "기타"
+    ],
+    "unsure": false,
+    "at": "2026-11-19T03:05:25.756Z",
+    "source": "manual"
+  }
+}

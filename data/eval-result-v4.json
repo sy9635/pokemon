@@ -1,0 +1,515 @@
+{
+  "version": "v4 (전 장르 이미지 재분류 후)",
+  "at": "2026-11-19T04:18:39.570Z",
+  "result": {
+    "labeled": 50,
+    "unsure": 2,
+    "sources": {
+      "accepted": 39,
+      "edited": 0,
+      "manual": 11
+    },
+    "total": {
+      "n": 48,
+      "overlap": 40,
+      "first": 36,
+      "exact": 25
+    },
+    "high": {
+      "n": 46,
+      "overlap": 39,
+      "first": 36,
+      "exact": 25
+    },
+    "low": {
+      "n": 2,
+      "overlap": 1,
+      "first": 0,
+      "exact": 0
+    },
+    "byGenre": [
+      {
+        "genre": "인디·밴드",
+        "human": 12,
+        "llm": 16,
+        "hit": 10
+      },
+      {
+        "genre": "발라드",
+        "human": 12,
+        "llm": 12,
+        "hit": 11
+      },
+      {
+        "genre": "재즈",
+        "human": 8,
+        "llm": 7,
+        "hit": 7
+      },
+      {
+        "genre": "포크·어쿠스틱",
+        "human": 6,
+        "llm": 8,
+        "hit": 4
+      },
+      {
+        "genre": "기타",
+        "human": 5,
+        "llm": 1,
+        "hit": 1
+      },
+      {
+        "genre": "댄스·아이돌",
+        "human": 5,
+        "llm": 8,
+        "hit": 5
+      },
+      {
+        "genre": "록·메탈",
+        "human": 4,
+        "llm": 5,
+        "hit": 3
+      },
+      {
+        "genre": "R&B·소울",
+        "human": 3,
+        "llm": 5,
+        "hit": 2
+      },
+      {
+        "genre": "EDM·일렉트로닉",
+        "human": 2,
+        "llm": 1,
+        "hit": 1
+      },
+      {
+        "genre": "트로트",
+        "human": 2,
+        "llm": 2,
+        "hit": 2
+      },
+      {
+        "genre": "힙합·랩",
+        "human": 1,
+        "llm": 2,
+        "hit": 0
+      }
+    ],
+    "misses": [
+      {
+        "id": "PF297380",
+        "title": "AKASAKI 1st WORLD TOUR: ONIGIRI [서울]",
+        "human": [
+          "인디·밴드"
+        ],
+        "llm": [
+          "댄스·아이돌"
+        ],
+        "confidence": "low"
+      },
+      {
+        "id": "PF306027",
+        "title": "TONE STUDIO LIVE, 안다영",
+        "human": [
+          "기타"
+        ],
+        "llm": [
+          "인디·밴드"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF304556",
+        "title": "김뮤지엄 단독 콘서트: FROM ZERO.",
+        "human": [
+          "인디·밴드"
+        ],
+        "llm": [
+          "R&B·소울",
+          "발라드"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF304625",
+        "title": "키드와인 콘서트: 사랑이야",
+        "human": [
+          "기타"
+        ],
+        "llm": [
+          "힙합·랩"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF304581",
+        "title": "이무진 전국투어 콘서트, 겨울 인사: From Winter [고양]",
+        "human": [
+          "발라드"
+        ],
+        "llm": [
+          "인디·밴드",
+          "포크·어쿠스틱"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF305197",
+        "title": "Super Rookie Challenge: Vocal Seaeon 1, Round 3",
+        "human": [
+          "기타"
+        ],
+        "llm": [
+          "R&B·소울",
+          "힙합·랩"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF306108",
+        "title": "욘욘 단독공연, YonYon 1st ONEMAN in Seoul",
+        "human": [
+          "EDM·일렉트로닉"
+        ],
+        "llm": [
+          "인디·밴드"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "PF305190",
+        "title": "수상한스테이지 (11.20)",
+        "human": [
+          "기타"
+        ],
+        "llm": [
+          "인디·밴드",
+          "록·메탈"
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "llm": {
+    "PF304569": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF305231": {
+      "genres": [
+        "포크·어쿠스틱",
+        "R&B·소울"
+      ],
+      "confidence": "low"
+    },
+    "PF305236": {
+      "genres": [
+        "재즈",
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF299887": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF303226": {
+      "genres": [
+        "기타"
+      ],
+      "confidence": "high"
+    },
+    "PF304558": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF297379": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF303562": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF297380": {
+      "genres": [
+        "댄스·아이돌"
+      ],
+      "confidence": "low"
+    },
+    "PF300915": {
+      "genres": [
+        "인디·밴드",
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF303225": {
+      "genres": [
+        "록·메탈",
+        "발라드"
+      ],
+      "confidence": "high"
+    },
+    "PF303596": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF301636": {
+      "genres": [
+        "EDM·일렉트로닉"
+      ],
+      "confidence": "high"
+    },
+    "PF306027": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF306087": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF303557": {
+      "genres": [
+        "발라드",
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF303223": {
+      "genres": [
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF304557": {
+      "genres": [
+        "발라드",
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF298542": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF304556": {
+      "genres": [
+        "R&B·소울",
+        "발라드"
+      ],
+      "confidence": "high"
+    },
+    "PF285499": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF304657": {
+      "genres": [
+        "포크·어쿠스틱",
+        "발라드"
+      ],
+      "confidence": "high"
+    },
+    "PF305743": {
+      "genres": [
+        "인디·밴드",
+        "록·메탈"
+      ],
+      "confidence": "high"
+    },
+    "PF303568": {
+      "genres": [
+        "발라드"
+      ],
+      "confidence": "high"
+    },
+    "PF305149": {
+      "genres": [
+        "인디·밴드",
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF306195": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF305152": {
+      "genres": [
+        "발라드",
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF306050": {
+      "genres": [
+        "트로트"
+      ],
+      "confidence": "high"
+    },
+    "PF304625": {
+      "genres": [
+        "힙합·랩"
+      ],
+      "confidence": "high"
+    },
+    "PF304624": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF305740": {
+      "genres": [
+        "트로트"
+      ],
+      "confidence": "high"
+    },
+    "PF300124": {
+      "genres": [
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF304581": {
+      "genres": [
+        "인디·밴드",
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF305145": {
+      "genres": [
+        "인디·밴드",
+        "록·메탈"
+      ],
+      "confidence": "high"
+    },
+    "PF300186": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF306190": {
+      "genres": [
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF305197": {
+      "genres": [
+        "R&B·소울",
+        "힙합·랩"
+      ],
+      "confidence": "high"
+    },
+    "PF305126": {
+      "genres": [
+        "발라드",
+        "R&B·소울"
+      ],
+      "confidence": "high"
+    },
+    "PF306108": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF299069": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF305195": {
+      "genres": [
+        "인디·밴드",
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF305192": {
+      "genres": [
+        "포크·어쿠스틱"
+      ],
+      "confidence": "high"
+    },
+    "PF305140": {
+      "genres": [
+        "발라드"
+      ],
+      "confidence": "high"
+    },
+    "PF301500": {
+      "genres": [
+        "발라드",
+        "R&B·소울"
+      ],
+      "confidence": "high"
+    },
+    "PF303578": {
+      "genres": [
+        "인디·밴드"
+      ],
+      "confidence": "high"
+    },
+    "PF305193": {
+      "genres": [
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF301553": {
+      "genres": [
+        "발라드",
+        "댄스·아이돌"
+      ],
+      "confidence": "high"
+    },
+    "PF300132": {
+      "genres": [
+        "재즈"
+      ],
+      "confidence": "high"
+    },
+    "PF305190": {
+      "genres": [
+        "인디·밴드",
+        "록·메탈"
+      ],
+      "confidence": "high"
+    },
+    "PF301534": {
+      "genres": [
+        "록·메탈",
+        "발라드"
+      ],
+      "confidence": "high"
+    }
+  }
+}
